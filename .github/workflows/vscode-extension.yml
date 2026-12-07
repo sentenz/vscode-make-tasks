@@ -41,7 +41,7 @@ jobs:
 
       - name: Run VS Code Extension
         id: extension
-        uses: sentenz/actions/vscode-extension@8e2d77bd7bd0c72d8a87d770b7eb8135e29d3c17 # 1.8.2
+        uses: sentenz/actions/vscode-extension@5635c2cfa0b3fc472fea74ad835ed99cba180872 # 1.8.4
         with:
           output-path: "out/extension.vsix"
           no-dependencies: "true"
@@ -97,7 +97,7 @@ jobs:
           fi
 
       - name: Package VS Code Extension
-        uses: sentenz/actions/vscode-extension@8e2d77bd7bd0c72d8a87d770b7eb8135e29d3c17 # 1.8.2
+        uses: sentenz/actions/vscode-extension@5635c2cfa0b3fc472fea74ad835ed99cba180872 # 1.8.4
         with:
           version: ${{ inputs.version }}
           output-path: "out/extension.vsix"
@@ -112,7 +112,7 @@ jobs:
           unzip -l "${VSIX_PATH}" | grep -F "extension/package.json"
 
       - name: Attach VSIX to GitHub Release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: ${{ inputs.version }}
           files: out/extension.vsix
