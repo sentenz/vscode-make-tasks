@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.12](https://github.com/sentenz/vscode-make-tasks/compare/1.7.11...1.7.12) (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update npm dependencies ([#101](https://github.com/sentenz/vscode-make-tasks/issues/101)) ([6ef5292](https://github.com/sentenz/vscode-make-tasks/commit/6ef52926249d9f0d24c5697dbf1941d14feaf44f))
+
 ## [1.7.11](https://github.com/sentenz/vscode-make-tasks/compare/1.7.10...1.7.11) (2026-12-01)
 
 ### Bug Fixes
