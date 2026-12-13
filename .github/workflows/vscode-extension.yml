@@ -41,7 +41,7 @@ jobs:
 
       - name: Run VS Code Extension
         id: extension
-        uses: sentenz/actions/vscode-extension@5635c2cfa0b3fc472fea74ad835ed99cba180872 # 1.8.4
+        uses: sentenz/actions/vscode-extension@87479ffb807f6a8e6b81ef86142883401cacaed2 # 1.8.6
         with:
           output-path: "out/extension.vsix"
           no-dependencies: "true"
@@ -97,7 +97,7 @@ jobs:
           fi
 
       - name: Package VS Code Extension
-        uses: sentenz/actions/vscode-extension@5635c2cfa0b3fc472fea74ad835ed99cba180872 # 1.8.4
+        uses: sentenz/actions/vscode-extension@87479ffb807f6a8e6b81ef86142883401cacaed2 # 1.8.6
         with:
           version: ${{ inputs.version }}
           output-path: "out/extension.vsix"
