@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.13](https://github.com/sentenz/vscode-make-tasks/compare/1.7.12...1.7.13) (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.76.0 ([#104](https://github.com/sentenz/vscode-make-tasks/issues/104)) ([09b66af](https://github.com/sentenz/vscode-make-tasks/commit/09b66afb541d4656c327b1267a204323bf3b9b73))
+
 ## [1.7.12](https://github.com/sentenz/vscode-make-tasks/compare/1.7.11...1.7.12) (2026-12-13)
 
 ### Bug Fixes
