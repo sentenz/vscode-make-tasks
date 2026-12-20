@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.14](https://github.com/sentenz/vscode-make-tasks/compare/1.7.13...1.7.14) (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** update dependency @modelcontextprotocol/server to v2.6.0 ([#106](https://github.com/sentenz/vscode-make-tasks/issues/106)) ([25a21f6](https://github.com/sentenz/vscode-make-tasks/commit/25a21f63d1ea715c440c304d1ebe0cad744f8bb8))
+
 ## [1.7.13](https://github.com/sentenz/vscode-make-tasks/compare/1.7.12...1.7.13) (2026-12-16)
 
 ### Bug Fixes
